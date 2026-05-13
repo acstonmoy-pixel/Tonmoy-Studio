@@ -1,0 +1,8 @@
+{
+  "name": "TONMOY Studio",
+  "description": "Premium digital creative agency specializing in branding, web design, and digital growth strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
